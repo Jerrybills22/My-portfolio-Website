@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jerry Ayayee | IT &amp; Web Engineer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <script src="vendor/tailwindcss.js"></script>
+  <script src="vendor/icons.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="home" class="min-h-screen flex flex-col">
+  <!-- Shared navigation and footer are mounted here by js/main.js. -->
+  <div id="site-header"></div>
+
+  <main class="flex-1 page-enter">
+    <section class="home-hero relative isolate w-full overflow-hidden">
+      <div class="relative z-10 max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-24 grid lg:grid-cols-12 gap-10 items-center min-h-[620px]">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium border border-white/20 bg-white/10 text-blue-200 backdrop-blur-sm">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Takoradi, Ghana &bull; IT Infrastructure, Cloud &amp; Web Engineer
+          </div>
+          <h1 class="font-display text-white text-4xl sm:text-5xl lg:text-6xl font-bold tracking-wide leading-tight">Jerry Ayie Ayayee</h1>
+          <p class="text-xl sm:text-2xl font-medium text-blue-200">
+            I am an <span id="typedRole"></span><span class="caret inline-block w-0.5 h-6 ml-1 align-middle bg-blue-200"></span>
+          </p>
+          <p class="text-base sm:text-lg leading-relaxed max-w-2xl text-slate-200">
+            I keep networks, computers and cloud systems running, and I build the websites that go with them. Based in Takoradi, Ghana.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="projects.html" class="px-6 py-3 rounded-xl font-semibold text-sm inline-flex items-center gap-2" style="background-color: var(--accent); color: var(--accent-ink);">See my work <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+            <a href="cv.html" class="px-5 py-3 rounded-xl border border-white/30 bg-white/10 text-white font-semibold text-sm inline-flex items-center gap-2 backdrop-blur-sm"><i data-lucide="file-text" class="w-4 h-4"></i> View / Print CV (PDF)</a>
+            <a href="contact.html" class="px-5 py-3 rounded-xl border border-white/20 bg-black/20 text-white font-semibold text-sm backdrop-blur-sm">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-xl overflow-hidden border bg-[#0a1118] text-[#e2eef2] shadow-xl font-mono text-sm" style="border-color: var(--border);">
+            <div class="flex items-center justify-between px-4 py-2.5 bg-[#15202b] text-[#94a3b8] text-xs">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                <span class="ml-2 font-medium">jerry@takoradi: ~</span>
+              </div>
+              <i data-lucide="terminal" class="w-3.5 h-3.5 opacity-70"></i>
+            </div>
+            <div id="termOutput" class="p-4 h-56 overflow-y-auto space-y-1.5 text-xs sm:text-sm" role="log"></div>
+            <form id="termForm" class="flex items-center gap-2 px-4 py-2.5 border-t border-white/10 bg-[#0d1620]">
+              <span class="font-bold text-[#3B82F6]">$</span>
+              <input id="termInput" type="text" placeholder="type help and press Enter" autocomplete="off" spellcheck="false" class="flex-1 bg-transparent border-0 outline-none text-[#e2eef2] placeholder-[#658090] text-xs sm:text-sm" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-14">
+      <div class="pt-2 border-t" style="border-color: var(--border);">
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold mb-6">Explore Each Page</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="about.html" class="rounded-2xl border p-5 hover:-translate-y-1 transition-all block" style="border-color: var(--border); background-color: var(--surface);">
+            <h3 class="font-heading text-lg font-bold">About Me</h3>
+            <p class="text-sm mt-1.5" style="color: var(--muted);">My background in IT support, networking, AWS cloud, languages, and hobbies.</p>
+            <span class="inline-flex items-center gap-1 text-sm font-semibold mt-3" style="color: var(--accent);">Open page &rarr;</span>
+          </a>
+          <a href="skills.html" class="rounded-2xl border p-5 hover:-translate-y-1 transition-all block" style="border-color: var(--border); background-color: var(--surface);">
+            <h3 class="font-heading text-lg font-bold">Skills</h3>
+            <p class="text-sm mt-1.5" style="color: var(--muted);">AWS Cloud, Cat 6e T568B networking, Windows &amp; Ubuntu, HTML/CSS/JS, and Excel automation.</p>
+            <span class="inline-flex items-center gap-1 text-sm font-semibold mt-3" style="color: var(--accent);">Open page &rarr;</span>
+          </a>
+          <a href="experience.html" class="rounded-2xl border p-5 hover:-translate-y-1 transition-all block" style="border-color: var(--border); background-color: var(--surface);">
+            <h3 class="font-heading text-lg font-bold">Experience &amp; Education</h3>
+            <p class="text-sm mt-1.5" style="color: var(--muted);">GPHA Dry Bulk Terminal, GRA Customs Division, AmaliTech Ghana, and GCTU.</p>
+            <span class="inline-flex items-center gap-1 text-sm font-semibold mt-3" style="color: var(--accent);">Open page &rarr;</span>
+          </a>
+          <a href="projects.html" class="rounded-2xl border p-5 hover:-translate-y-1 transition-all block" style="border-color: var(--border); background-color: var(--surface);">
+            <h3 class="font-heading text-lg font-bold">Projects</h3>
+            <p class="text-sm mt-1.5" style="color: var(--muted);">All 10 projects including School SBA, School Website, Accounting &amp; Attendance Excel, and PhishShield.</p>
+            <span class="inline-flex items-center gap-1 text-sm font-semibold mt-3" style="color: var(--accent);">Open page &rarr;</span>
+          </a>
+          <a href="notes.html" class="rounded-2xl border p-5 hover:-translate-y-1 transition-all block" style="border-color: var(--border); background-color: var(--surface);">
+            <h3 class="font-heading text-lg font-bold">Notes</h3>
+            <p class="text-sm mt-1.5" style="color: var(--muted);">AWS Cloud Administrator lab write-ups and field networking checklists.</p>
+            <span class="inline-flex items-center gap-1 text-sm font-semibold mt-3" style="color: var(--accent);">Open page &rarr;</span>
+          </a>
+          <a href="contact.html" class="rounded-2xl border p-5 hover:-translate-y-1 transition-all block" style="border-color: var(--border); background-color: var(--surface);">
+            <h3 class="font-heading text-lg font-bold">Contact</h3>
+            <p class="text-sm mt-1.5" style="color: var(--muted);">Email, phone, WhatsApp, GitHub, and direct message form.</p>
+            <span class="inline-flex items-center gap-1 text-sm font-semibold mt-3" style="color: var(--accent);">Open page &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <!-- Load shared content before the page behavior that consumes it. -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

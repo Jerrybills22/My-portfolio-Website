@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Jerry Ayayee</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <script src="vendor/tailwindcss.js"></script>
+  <script src="vendor/icons.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="projects" class="min-h-screen flex flex-col">
+  <!-- Shared navigation and footer are mounted here by js/main.js. -->
+  <div id="site-header"></div>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 page-enter">
+    <a href="index.html" class="inline-flex items-center gap-2 text-sm font-medium mb-5" style="color: var(--muted);"><i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Home</a>
+
+    <div class="relative rounded-2xl overflow-hidden border shadow-lg mb-10 h-56 sm:h-64 bg-slate-900" style="border-color: var(--border);">
+      <img data-portfolio-image="projects" src="assets/images/projects.jpg" alt="Code screen" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent"></div>
+      <div class="absolute bottom-0 p-6 sm:p-8 text-white">
+        <h1 class="font-display text-3xl sm:text-5xl font-bold">Projects</h1>
+        <p class="mt-2 text-sm sm:text-base text-slate-200">School automation systems, vessel reporting, networking, AWS labs, web builds, and PhishShield.</p>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-8">
+      <button type="button" data-filter="all" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border cursor-pointer" style="background-color: var(--accent); color: var(--accent-ink); border-color: var(--accent);">All</button>
+      <button type="button" data-filter="automation" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border cursor-pointer" style="border-color: var(--border); background-color: var(--surface); color: var(--text);">Automation</button>
+      <button type="button" data-filter="network" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border cursor-pointer" style="border-color: var(--border); background-color: var(--surface); color: var(--text);">Networking</button>
+      <button type="button" data-filter="cloud" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border cursor-pointer" style="border-color: var(--border); background-color: var(--surface); color: var(--text);">Cloud</button>
+      <button type="button" data-filter="web" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border cursor-pointer" style="border-color: var(--border); background-color: var(--surface); color: var(--text);">Web</button>
+      <button type="button" data-filter="cybersecurity" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border cursor-pointer" style="border-color: var(--border); background-color: var(--surface); color: var(--text);">Cybersecurity</button>
+    </div>
+
+    <div id="projectsGrid" class="grid md:grid-cols-2 gap-6"></div>
+  </main>
+
+  <!-- PhishShield Demo Modal -->
+  <div id="phishModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm no-print">
+    <div class="w-full max-w-xl rounded-2xl border shadow-2xl overflow-hidden page-enter" style="background-color: var(--surface); border-color: var(--border); color: var(--text);">
+      <div class="flex items-center justify-between px-5 py-4 border-b" style="border-color: var(--border); background-color: var(--bg);">
+        <div class="flex items-center gap-2.5"><i data-lucide="shield" class="w-5 h-5" style="color: var(--accent);"></i><h3 class="font-bold text-base">PhishShield — Heuristic URL Demo</h3></div>
+        <button type="button" id="closePhishModalBtn" class="p-1.5 rounded-lg hover:bg-black/10 cursor-pointer"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="p-5 space-y-4">
+        <form id="phishForm" class="flex flex-col sm:flex-row gap-2">
+          <input type="text" id="phishUrlInput" value="http://secure-login-verify.account-update.xyz/signin" class="flex-1 px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm font-mono" style="background-color: var(--bg); border-color: var(--border); color: var(--text);" />
+          <button type="submit" class="px-4 py-2.5 rounded-xl font-semibold text-sm cursor-pointer" style="background-color: var(--accent); color: var(--accent-ink);">Scan</button>
+        </form>
+        <div id="phishResultBox"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+  <!-- Load shared content before the page behavior that consumes it. -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

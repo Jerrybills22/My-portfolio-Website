@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | Jerry Ayayee</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <script src="vendor/tailwindcss.js"></script>
+  <script src="vendor/icons.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="about" class="min-h-screen flex flex-col">
+  <!-- Shared navigation and footer are mounted here by js/main.js. -->
+  <div id="site-header"></div>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 page-enter">
+    <a href="index.html" class="inline-flex items-center gap-2 text-sm font-medium mb-5" style="color: var(--muted);"><i data-lucide="arrow-left" class="w-4 h-4"></i> Back to Home</a>
+
+    <div class="relative rounded-2xl overflow-hidden border shadow-lg mb-10 h-56 sm:h-64 bg-slate-900" style="border-color: var(--border);">
+      <img data-portfolio-image="about" src="assets/images/about.jpg" alt="IT workspace" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent"></div>
+      <div class="absolute bottom-0 p-6 sm:p-8 text-white">
+        <h1 class="font-display text-3xl sm:text-5xl font-bold">About Me</h1>
+        <p class="mt-2 text-sm sm:text-base text-slate-200">IT infrastructure, technical support, networking, and front-end web development in Takoradi, Ghana.</p>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-8 rounded-2xl border p-6 sm:p-8 space-y-4" style="border-color: var(--border); background-color: var(--surface);">
+        <h2 class="font-heading text-2xl font-bold">Who I Am</h2>
+        <p class="leading-relaxed" style="color: var(--muted);">I am an IT professional with hands-on experience in technical support, network infrastructure, and front-end web development. I completed a <strong style="color: var(--text);">Bachelor of Information Technology</strong> at GCTU and am working towards my <strong style="color: var(--text);">AWS Cloud Administrator</strong> certification.</p>
+        <p class="leading-relaxed" style="color: var(--muted);">At the <strong style="color: var(--text);">Ghana Ports and Harbour Authority (Dry Bulk Terminal)</strong>, I supported ~20 PCs and 10 printers per department, built UTP Cat 6e network cabling, configured backup wireless links for ship loaders, and automated a vessel reporting workflow in Excel.</p>
+        <a href="cv.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm mt-2" style="background-color: var(--accent); color: var(--accent-ink);"><i data-lucide="file-text" class="w-4 h-4"></i> Open Printable CV (PDF)</a>
+      </div>
+      <div class="lg:col-span-4 space-y-6">
+        <div class="rounded-2xl border p-6 space-y-3" style="border-color: var(--border); background-color: var(--surface);">
+          <h3 class="font-bold text-lg">Languages</h3>
+          <p class="text-sm" style="color: var(--muted);">English, Ewe, Fante, Twi</p>
+        </div>
+        <div class="rounded-2xl border p-6 space-y-3" style="border-color: var(--border); background-color: var(--surface);">
+          <h3 class="font-bold text-lg">Away from the Screen</h3>
+          <p class="text-sm" style="color: var(--muted);">Reading, Video Games, Football, Basketball, Exercise, Walking, Anime &amp; Donghua, Music, Travelling.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <!-- Load shared content before the page behavior that consumes it. -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
